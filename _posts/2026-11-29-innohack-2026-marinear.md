@@ -1,6 +1,6 @@
 ---
 title: "INNOHACK 2026 회고 — 놓친 무전 한 마디를 다시 듣게, marinEar (우수상)"
-date: 2026-11-30
+date: 2026-11-29 23:00:00 +0900
 categories: [hackathon]
 tags: [INNOHACK, 해커톤, marinEar, PWA, 음성인식, 번역, Vercel, Render]
 toc: true
