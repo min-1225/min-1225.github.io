@@ -116,8 +116,8 @@ analytics:
 author:
   name             : "min-1225"
   avatar           : # path of avatar image, e.g. "/assets/images/bio-photo.jpg"
-  bio              : "I am an **amazing** person."
-  location         : "Somewhere"
+  bio              : "만들고, 배포하고, 기록합니다"
+  location         : "Korea"
   email            :
   # fediverse      : "@you@instance.social"  # used for fediverse:creator meta tag
   links:
