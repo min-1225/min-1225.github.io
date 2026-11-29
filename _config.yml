@@ -21,7 +21,7 @@ title                    : "min-1225 dev log"
 title_separator          : "-"
 subtitle                 : # site tagline that appears below site title in masthead
 name                     : "min-1225"
-description              : "An amazing website."
+description              : "만들고, 배포하고, 기록합니다"
 url                      : "https://min-1225.github.io"
 baseurl                  : # the subpath of your site, e.g. "/blog"
 repository               : # GitHub username/repo-name e.g. "mmistakes/minimal-mistakes"
