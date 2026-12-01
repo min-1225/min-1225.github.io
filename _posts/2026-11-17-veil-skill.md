@@ -1,6 +1,6 @@
 ---
 title: "veil-skill 제작기 — AI가 보기 전에 가리고, 끝나면 되돌리는 Claude Code 스킬"
-date: 2026-12-01 13:30:00 +0900
+date: 2026-11-17 18:00:00 +0900
 categories: [project]
 tags: [Claude Code, 스킬, 개인정보, 마스킹, PII, VeilNote, 평가셋, CLI]
 toc: true
